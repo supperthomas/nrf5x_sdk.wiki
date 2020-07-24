@@ -11,3 +11,5 @@ if BSP_USING_SOFTDEVICE
     source "packages/nrf5x_sdk-latest/Kconfig"
 endif
 ```
+
+3. BSAL层接入：
