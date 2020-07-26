@@ -13,3 +13,13 @@ endif
 ```
 
 3. BSAL层接入：
+
+4. 蓝牙example
+
+### peripheral
+
+ - ble_app_beacon[已完成]:发送beacon广播 ()
+ - ble_app_blinky: profile: [ble_lbs(nordic vendor) LED Button Service Server]
+                  > uuid:128bit 
+                  > button CCCD (NOTIFY, READ)
+                  > LED CHAR (READ, WRITE)
