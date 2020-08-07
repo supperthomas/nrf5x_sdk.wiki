@@ -12,7 +12,7 @@ Welcome to the nrf5x_sdk wiki!
 
 5. 提供添加其他开发板的使用方法，或者提供文件夹，支持不同开发板
 
-
+6.有空还是得整理整理bsp
 
 ### peripheral
 
