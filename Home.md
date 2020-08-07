@@ -10,6 +10,10 @@ Welcome to the nrf5x_sdk wiki!
 
 4. 蓝牙example
 
+5. 提供添加其他开发板的使用方法，或者提供文件夹，支持不同开发板
+
+
+
 ### peripheral
 
  - ble_app_beacon[已完成]:发送beacon广播 ()
